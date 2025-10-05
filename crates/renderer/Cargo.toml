@@ -1,0 +1,10 @@
+[package]
+name = "ferro-renderer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "0.20"
+pollster = "0.3"
+log = "0.4"
+winit = "0.30"   # <--- Tambahkan baris ini

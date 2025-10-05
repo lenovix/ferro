@@ -1,0 +1,79 @@
+# =====================================
+# ⚙️ Rust / Cargo
+# =====================================
+/target/
+/Cargo.lock
+**/target/
+/**/target/
+
+# Build output dari cargo atau tool eksternal
+*.rlib
+*.rmeta
+*.dSYM
+*.pdb
+
+# =====================================
+# 🧪 Logs & Temp
+# =====================================
+*.log
+*.tmp
+*.bak
+
+# =====================================
+# 🧰 OS Files
+# =====================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# =====================================
+# 🧑‍💻 IDE & Editor
+# =====================================
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains (CLion / IntelliJ / RustRover)
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =====================================
+# 🧩 Dependency / Tool cache
+# =====================================
+/node_modules/
+/npm-debug.log
+/.cargo/
+/rustup/
+**/.cargo/
+/target/debug/
+/target/release/
+
+# =====================================
+# 🧪 Build Artifacts dari ferro
+# =====================================
+/crates/*/target/
+/examples/*/target/
+/tests/*/target/
+
+# =====================================
+# 🧰 Generated / Temporary Files
+# =====================================
+*.old
+*.orig
+*.swp
+*.swo
+*.zip
+*.tar.gz
+
+# =====================================
+# 🚀 Ferro Project Specific
+# =====================================
+/dist/
+/build/
+/out/
+/generated/
